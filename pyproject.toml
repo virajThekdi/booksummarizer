@@ -1,0 +1,17 @@
+[project]
+name = "booksummirzer"
+version = "0.2.0"
+description = "HRKE — Hierarchical Reasoning Knowledge Engine: Vectorless RAG for Smart Book Summaries"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.30",
+    "PyMuPDF>=1.23",
+    "sentence-transformers>=2.2",
+    "scikit-learn>=1.3",
+    "httpx>=0.27",
+    "reportlab>=4.0",
+    "pydantic>=2.0",
+]
+
+[dependency-groups]
+dev = ["ruff"]
